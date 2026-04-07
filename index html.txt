@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw Setup Service</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #f5f6fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #0d6efd, #6610f2);
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      font-weight: 700;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+      font-weight: 300;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .cta {
+      background: #0d6efd;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .cta h2 {
+      font-size: 2.4em;
+      margin: 0 0 20px;
+    }
+    .cta button {
+      padding: 15px 30px;
+      font-size: 1em;
+      color: #fff;
+      background: #6610f2;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .cta button:hover {
+      background: #520dc2;
+    }
+    section {
+      margin-top: 40px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+    }
+    section h2 {
+      color: #0d6efd;
+      font-size: 1.8em;
+      margin-bottom: 20px;
+    }
+    ul, ol {
+      padding-left: 40px;
+    }
+    ul li, ol li {
+      margin: 10px 0;
+    }
+    .pricing p {
+      font-size: 1.2em;
+      margin: 10px 0;
+    }
+    footer {
+      text-align: center;
+      background: #0d6efd;
+      color: #fff;
+      padding: 20px 0;
+      margin-top: 40px;
+      border-top: 5px solid #6610f2;
+    }
+    footer a {
+      color: #ffc107;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Effortless OpenClaw Setup Service</h1>
+    <p>Your automation journey starts here. Stress-free installation and onboarding for everyone.</p>
+  </header>
+
+  <div class="container">
+    <section class="cta">
+      <h2>Launch Your OpenClaw Setup in 48 Hours</h2>
+      <p>Let us handle the technical details so you can focus on growing your business.</p>
+      <button onclick="window.location.href='mailto:tigha66@gmail.com';">Book Your Consultation</button>
+    </section>
+
+    <section class="features">
+      <h2>What We Offer</h2>
+      <ul>
+        <li>Quick and seamless OpenClaw installation.</li>
+        <li>Custom workflows tailored to your business needs.</li>
+        <li>Simple onboarding to help you get started immediately.</li>
+        <li>Ongoing support for troubleshooting and updates.</li>
+      </ul>
+    </section>
+
+    <section class="workflow">
+      <h2>How It Works</h2>
+      <ol>
+        <li><strong>Consultation:</strong> Discuss your needs with our experts.</li>
+        <li><strong>Installation:</strong> We deploy and configure OpenClaw for your environment.</li>
+        <li><strong>Onboarding:</strong> Learn how to make the most of OpenClaw with our guidance.</li>
+        <li><strong>Support:</strong> Stay on track with continuous updates and assistance.</li>
+      </ol>
